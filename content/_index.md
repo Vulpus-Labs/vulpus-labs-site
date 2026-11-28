@@ -5,7 +5,7 @@ title = "Vulpus Labs"
 # colour. The page body below is the paragraph under the headline. `video`
 # is a YouTube id, embedded beside the copy.
 [hero]
-headline = "Three Synth Plugins you can *play right now*."
+headline = "Three synth plugins you can *play right now*."
 chips = ["CLAP", "VST3", "macOS", "Windows", "Linux"]
 highlight = "Web preview available now"
 video = "9Eo3w9CtHKI"
@@ -47,4 +47,5 @@ all three run in a browser tab today — no install and no signup required.
 [vxn-1c](/products/vxn-1c/#downloads) or
 [vxn-2b](/products/vxn-2b/#downloads). Until unlocked with a licence code,
 they fade to silence briefly once a minute. Want to beta-test? Email
-[vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) for an unlock code.
+[vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) for an unlock code,
+or [get release news](#signup).
