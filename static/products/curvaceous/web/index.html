@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curvaceous: web demo</title>
+  <!-- Link previews (Open Graph, X): the faceplate. Crawlers want absolute
+       URLs, so these name the published page, where `cargo xtask deploy-web` puts it.
+       The page itself is built by silkscreen-page.mjs (0326). -->
+  <meta name="description" content="Play Curvaceous, the Vulpus Labs synth whose waveforms you draw and morph, in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vulpus Labs">
+  <meta property="og:title" content="Curvaceous: web demo">
+  <meta property="og:description" content="Play Curvaceous, the Vulpus Labs synth whose waveforms you draw and morph, in your browser.">
+  <meta property="og:url" content="https://vulpuslabs.com/products/curvaceous/web/">
+  <meta property="og:image" content="https://vulpuslabs.com/products/curvaceous/web/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="611">
+  <meta property="og:image:alt" content="The Curvaceous faceplate">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://vulpuslabs.com/products/curvaceous/web/og-image.png">
+</head>
+<body>
+  <script type="module">
+    import * as wasm from "./pkg/curvaceous_web.js";
+    import { mountSynthPage } from "./silkscreen-page.mjs";
+
+    mountSynthPage({
+      wasm,
+      name: "Curvaceous",
+      blurb: "the synth whose waveforms you draw and morph",
+      engine: "./curvaceous_web_engine.wasm",
+      example: "curvaceous-web",
+      vendor: { name: "Vulpus Labs", url: "https://vulpuslabs.com" },
+      homepage: "https://vulpuslabs.com/products/curvaceous/",
+      tempo: true,
+      links: [
+        { text: "About Curvaceous", href: "https://vulpuslabs.com/products/curvaceous/" },
+      ],
+      signup: {
+        action: "https://buttondown.com/api/emails/embed-subscribe/vulpuslabs",
+        text: "One email when Curvaceous is released, then the odd note about new synths and effects.",
+        fields: { tag: "curvaceous" },
+      },
+    });
+  </script>
+</body>
+</html>
