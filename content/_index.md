@@ -5,7 +5,7 @@ title = "Vulpus Labs"
 # colour. The page body below is the paragraph under the headline. `video`
 # is a YouTube id, embedded beside the copy.
 [hero]
-headline = "Three synth plugins you can *play right now*."
+headline = "Four synths you can *play right now*."
 chips = ["CLAP", "VST3", "macOS", "Windows", "Linux"]
 highlight = "Web preview available now"
 video = "9Eo3w9CtHKI"
@@ -39,8 +39,9 @@ heading = "How it is built"
 text = "DSP notes, write-ups and the odd dead end."
 +++
 
-Three synthesizer plugins for macOS, Windows and Linux. The full versions of
-all three run in a browser tab today — no install and no signup required.
+Four synthesizers, three of them plugins for macOS, Windows and Linux, with
+Curvaceous's on its way. The full versions of all four run in a browser tab
+today — no install and no signup required.
 
 **Beta releases of the CLAP and VST®3 plugins are available now:** download
 [PolyKritter](/products/polykritter/#downloads),

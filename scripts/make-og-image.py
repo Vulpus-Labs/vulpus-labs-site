@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compose the homepage link-preview image (assets/og-image.png, 1200x630).
 
-The Vulpus Labs logo sits on the left; the three synths' faceplates are
+The Vulpus Labs logo sits on the left; the four synths' faceplates are
 stacked on the right, each overlapping the one behind it. Re-run after
 regenerating the faceplates (scripts/capture-faceplates.mjs).
 
@@ -20,9 +20,9 @@ INK = "#1a1917"
 LINE = "#3a3732"
 
 # Back to front: each sits lower and further right than the one before.
-FACEPLATES = ["vxn-1c", "vxn-2b", "polykritter"]
+FACEPLATES = ["vxn-1c", "vxn-2b", "polykritter", "curvaceous"]
 SHOT_W = 660
-STEP = (105, 118)
+STEP = (90, 72)
 STACK_RIGHT, STACK_TOP = W - 36, 34
 
 

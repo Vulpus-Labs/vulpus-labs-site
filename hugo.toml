@@ -42,6 +42,6 @@ pageRef = '/contact'
 weight = 60
 
 [params]
-description = 'Three synthesizer plugins, in beta as CLAP and VST3 for macOS, Windows and Linux — play them in your browser now.'
+description = 'Four synthesizers you can play in your browser now, three in beta as CLAP and VST3 plugins for macOS, Windows and Linux.'
 tagline = 'Synth plugins you can play in your browser'
 
