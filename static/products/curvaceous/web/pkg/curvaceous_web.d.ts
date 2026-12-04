@@ -145,11 +145,11 @@ export interface InitOutput {
     readonly webhost_setZoom: (a: number, b: number) => void;
     readonly webhost_stop: (a: number) => void;
     readonly webhost_zoom: (a: number) => number;
-    readonly wasm_bindgen__convert__closures_____invoke__h904244284ad79c6c: (a: number, b: number, c: number) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h344d421fa73dde87: (a: number, b: number, c: number) => void;
     readonly wasm_bindgen__convert__closures_____invoke__h1707fddd86a6f68e: (a: number, b: number, c: any, d: any) => void;
     readonly wasm_bindgen__convert__closures_____invoke__h3ae15ede0744e005: (a: number, b: number, c: any) => [number, number];
-    readonly wasm_bindgen__convert__closures_____invoke__h4b50964efdd23433: (a: number, b: number, c: any) => void;
-    readonly wasm_bindgen__convert__closures_____invoke__h2a25406198fcbf45: (a: number, b: number) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h022bf4798b7c39d0: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen__convert__closures_____invoke__h4f1a025a7c52bb55: (a: number, b: number) => void;
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __wbindgen_exn_store: (a: number) => void;
