@@ -11,6 +11,7 @@ release = "v0.7.3-rc.2"
 releaseRepo = "Vulpus-Labs/patches"
 formats = ["CLAP", "Standalone"]
 license = "See LICENSE"
+source = "https://github.com/Vulpus-Labs/patches"
 
 [[downloads]]
 platform = "macOS"

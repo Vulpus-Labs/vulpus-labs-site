@@ -35,6 +35,8 @@
       <a class="btn btn-primary" href="{{ . | relURL }}"><span class="play-glyph"></span>Play it now</a>
       {{ end }}
       <a class="btn btn-secondary" href="{{ $p.RelPermalink }}">More about {{ $p.Title }}</a>
+      {{ with $p.Params.manual }}<a class="btn btn-secondary" href="{{ . | relURL }}">Manual</a>{{ end }}
+      {{ with $p.Params.source }}<a class="btn btn-secondary" href="{{ . }}" target="_blank" rel="noopener noreferrer">Source<span class="external-marker" aria-hidden="true">↗</span></a>{{ end }}
     </div>
     {{ if and .downloads $p.Params.downloads }}
     {{ $repo := or $p.Params.releaseRepo site.Params.releaseRepo }}

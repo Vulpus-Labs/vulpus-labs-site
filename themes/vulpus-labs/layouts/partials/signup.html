@@ -6,7 +6,8 @@
 <div class="signup-panel" id="{{ $id }}">
   <div class="signup-copy">
     <h2>{{ default "Hear about new releases" .heading }}</h2>
-    <p>{{ with .text }}{{ . | markdownify }}{{ else }}New synths and effects, and the odd note on how they are built. A few emails a year; unsubscribe any time.{{ end }}</p>
+    <p>{{ with .text }}{{ . | markdownify }}{{ else }}An email when a new synth or effect is out, or a beta is released. A few a year; unsubscribe any time.{{ end }}</p>
+    {{ with site.Params.patreon }}<p class="signup-patreon">To support the work, there is a <a href="{{ . }}" target="_blank" rel="noopener noreferrer">Patreon<span class="external-marker" aria-hidden="true">↗</span></a>.</p>{{ end }}
   </div>
   <form class="signup-form" action="https://buttondown.com/api/emails/embed-subscribe/vulpuslabs" method="post" target="_blank">
     <label class="visually-hidden" for="{{ $id }}-email">Email address</label>

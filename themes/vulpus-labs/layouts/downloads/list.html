@@ -1,0 +1,91 @@
+{{ define "main" }}
+{{/* Every product with downloads, in weight order, each a <details> that
+     opens to its files by platform, then format. /downloads/#slug opens
+     that product's entry. */}}
+{{ $all := (where (where site.RegularPages "Type" "products") "Params.downloads" "!=" nil).ByWeight }}
+{{/* The synths, then the effects, then the rest. */}}
+{{ $synths := slice }}{{ $fx := slice }}{{ $rest := slice }}
+{{ range $all }}{{ if .Params.webdemo }}{{ $synths = $synths | append . }}{{ else if eq .Params.range "fx" }}{{ $fx = $fx | append . }}{{ else }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
+{{ $products := $synths | append $fx | append $rest }}
+<div class="wrap wrap-prose">
+  <header class="archive-header">
+    {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h1>{{ default .Title .Params.heading }}</h1>
+    {{ with .Content }}<div class="archive-description">{{ . }}</div>{{ end }}
+  </header>
+</div>
+<section class="section-tight">
+  <div class="wrap wrap-prose">
+    <div class="dl-list">
+      {{ range $products }}
+      {{ $p := . }}
+      {{ $slug := .File.ContentBaseName }}
+      {{ $repo := or .Params.releaseRepo site.Params.releaseRepo }}
+      {{ $platforms := slice }}
+      {{ range .Params.downloads }}{{ if not (in $platforms .platform) }}{{ $platforms = $platforms | append .platform }}{{ end }}{{ end }}
+      <details class="dl-item" id="{{ $slug }}"{{ with .Params.accent }} style="--accent: {{ . }}"{{ end }}>
+        <summary>
+          <span class="dl-name">{{ .Title }}</span>
+          {{ with .Params.version }}<span class="dl-version">v{{ . }}</span>{{ end }}
+          {{ with .Params.tagline }}<span class="dl-tagline">{{ . }}</span>{{ end }}
+        </summary>
+        <div class="dl-body">
+          <dl class="dl-platforms">
+            {{ range $platforms }}
+            {{ $os := . }}
+            <div class="dl-row">
+              <dt>{{ partial "os-icon.html" $os }}{{ $os }}</dt>
+              <dd>
+                {{ range where $p.Params.downloads "platform" $os }}
+                {{ $href := .url }}
+                {{ with .asset }}{{ $href = printf "https://github.com/%s/releases/download/%s/%s" $repo $p.Params.release . }}{{ end }}
+                <a href="{{ $href }}">{{ .format }}{{ with .arch }} <span class="dl-arch">{{ . }}</span>{{ end }} ↓</a>
+                {{ end }}
+              </dd>
+            </div>
+            {{ end }}
+          </dl>
+          <p class="dl-links">
+            <a href="{{ .RelPermalink }}">About {{ .Title }}</a>
+            {{ with .Params.manual }}<a href="{{ . | relURL }}">Manual</a>{{ end }}
+            {{ with .Params.source }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Source ↗</a>{{ end }}
+            {{ range .Params.extras }}
+            {{ $href := .url }}
+            {{ with .asset }}{{ $href = printf "https://github.com/%s/releases/download/%s/%s" $repo $p.Params.release . }}{{ end }}
+            <a href="{{ $href }}">{{ .label }}</a>
+            {{ end }}
+          </p>
+        </div>
+      </details>
+      {{ end }}
+    </div>
+    <aside class="downloads-callout">
+      <h3>Installing</h3>
+      <p>Unzip the download and copy the <code>.clap</code> file into your CLAP folder, or the
+        <code>.vst3</code> into your VST3 folder, then rescan plugins in your DAW:</p>
+      <pre><code>macOS     CLAP  ~/Library/Audio/Plug-Ins/CLAP/
+          VST3  ~/Library/Audio/Plug-Ins/VST3/
+Windows   CLAP  C:\Program Files\Common Files\CLAP\
+          VST3  C:\Program Files\Common Files\VST3\
+Linux     CLAP  ~/.clap/
+          VST3  ~/.vst3/</code></pre>
+      <p>The synths' and effects' macOS builds are signed and notarized by Apple. The Windows and
+        Linux builds are not signed: if Windows blocks a plugin, right-click the downloaded zip,
+        choose <em>Properties</em>, tick <em>Unblock</em> and unzip it again. Patches has its own
+        install notes on <a href="{{ "/products/patches/" | relURL }}">its page</a>.</p>
+    </aside>
+    {{ partial "vst-compatible.html" . }}
+  </div>
+</section>
+<script>
+  (function () {
+    function open() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var el = id && document.getElementById(id);
+      if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView(); }
+    }
+    open();
+    window.addEventListener("hashchange", open);
+  })();
+</script>
+{{ end }}

@@ -79,7 +79,7 @@ plugins.
 - Responsive; honours `prefers-reduced-motion`
 
 **Layout Features:**
-- Sticky header; nav (Synths, Effects, Modules, Manuals, Patreon, Repos, Contact) from
+- Sticky header; nav (Synths, Effects, Modules, Manuals, Downloads, Patreon, Repos, Contact) from
   `[menus.main]` in hugo.toml, entries with `params.external = true` open in a
   new tab
 - Templates are full-bleed: `baseof.html` no longer constrains width. Each
@@ -98,6 +98,11 @@ plugins.
 - Product pages: hero with faceplate shot and a browser CTA, gallery, sound
   examples, prose, a repeat web-demo call-out, downloads, cross-links to the
   rest of the range
+- `/downloads/` (`layouts/downloads/list.html`): every product with downloads,
+  synths then effects then the rest, each a `<details>` opening to its files by
+  platform; `/downloads/#slug` opens that entry. `/play/` (`layouts/play/list.html`):
+  each web synth's faceplate beside Launch, Manual and Download
+- Products may set `source` (a repository URL) for a Source button
 - No blog: it was removed, and `/posts/` redirects to Patreon (`static/_redirects`)
 - Mailing list: `partials/signup.html` posts straight to Buttondown
   (`vulpuslabs`), with a hidden `tag` naming where the signup came from: the

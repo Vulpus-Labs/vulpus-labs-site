@@ -10,6 +10,7 @@ blurb = "Boosts the overtones already in a sound at two intervals above its stro
 status = "shipping"
 formats = ["CLAP", "VST3"]
 license = "Free · MIT or Apache-2.0"
+source = "https://github.com/Vulpus-Labs/vxn-free"
 version = "0.3.0"
 signed = true
 manual = "/manuals/glow-up/"

@@ -25,6 +25,11 @@ pageRef = '/manuals'
 weight = 15
 
 [[menus.main]]
+name = 'Downloads'
+pageRef = '/downloads'
+weight = 16
+
+[[menus.main]]
 name = 'Patreon'
 url = 'https://www.patreon.com/cw/VulpusLabs'
 weight = 20
@@ -44,6 +49,7 @@ pageRef = '/contact'
 weight = 60
 
 [params]
-description = 'Four synthesizers you can play in your browser now, three in beta as CLAP and VST3 plugins for macOS, Windows and Linux.'
-tagline = 'Synth plugins you can play in your browser'
+description = 'Free synthesizers and effects, as CLAP and VST3 plugins for macOS, Windows and Linux. The synths also play in your browser.'
+tagline = 'Free synths and effects'
+patreon = 'https://www.patreon.com/cw/VulpusLabs'
 

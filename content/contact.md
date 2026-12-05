@@ -1,21 +1,22 @@
 +++
 title = "Contact"
-tagline = "Bug reports, questions, licensing — all welcome."
+tagline = "Bug reports and questions welcome."
 +++
 
 ## Email
 
 <vulpuslabs@gmail.com>
 
-The fastest route for anything that isn't a bug: licensing questions, press,
+The fastest route for anything that isn't a bug: questions, press,
 collaboration, or "does vxn-2b do *this*?". It is also where bug reports
-for vxn-1c, vxn-2b and the PolyKritter plugin go, as their code is not public.
+for vxn-1c, vxn-2b, PolyKritter and Curvaceous go, as their code is not public.
 
 ## Bugs and feature requests
 
 Please raise these as issues on the repository for the product, so they stay
 visible and searchable:
 
+- [vxn-free](https://github.com/Vulpus-Labs/vxn-free/issues) — the effects: Beverley, Wesley and Glow-Up
 - [patches](https://github.com/Vulpus-Labs/patches/issues) — the Patches engine,
   DSL and player
 - [patches-bundles](https://github.com/Vulpus-Labs/patches-bundles/issues) —
@@ -38,4 +39,4 @@ module *behaves* comes to me.
 ## Elsewhere
 
 - [github.com/Vulpus-Labs](https://github.com/Vulpus-Labs) — every repository
-- [patreon.com/cw/VulpusLabs](https://www.patreon.com/cw/VulpusLabs) — Vulpus Labs on Patreon
+- [patreon.com/cw/VulpusLabs](https://www.patreon.com/cw/VulpusLabs) — to support Vulpus Labs

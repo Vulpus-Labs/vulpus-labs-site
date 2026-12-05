@@ -50,9 +50,12 @@
           {{ with .Params.manual }}
           <a class="btn btn-secondary btn-lg" href="{{ . | relURL }}">Manual</a>
           {{ end }}
+          {{ with .Params.source }}
+          <a class="btn btn-secondary btn-lg" href="{{ . }}" target="_blank" rel="noopener noreferrer">Source<span class="external-marker" aria-hidden="true">↗</span></a>
+          {{ end }}
         </div>
         {{ if $demo }}
-        <p class="also-tagline">{{ with .Params.demoNote }}{{ . | markdownify }}{{ else }}No install, no account. Works in Chrome, Edge and Firefox — play it from
+        <p class="also-tagline">{{ with .Params.demoNote }}{{ . | markdownify }}{{ else }}Works in Chrome, Edge, Firefox and Safari — play it from
           your computer keyboard, or plug in a MIDI controller.{{ end }}</p>
         {{ end }}
         {{ if eq .Params.status "beta" }}<p class="also-tagline"><a href="#signup">Get an email when it is released ↓</a></p>{{ end }}
@@ -112,11 +115,11 @@
     <div class="wrap">
       <div class="demo-panel">
         <div>
-          <h2>Still deciding?</h2>
-          <p>{{ with $page.Params.demoPitch }}{{ . | markdownify }}{{ else }}The whole synth runs in the tab. Every control, every preset, the
-            same sound the plugin makes — and nothing to uninstall afterwards.{{ end }}</p>
+          <h2>Play it first</h2>
+          <p>{{ with $page.Params.demoPitch }}{{ . | markdownify }}{{ else }}The browser version is the same engine and faceplate as the plugin,
+            with every control and preset. Nothing to install.{{ end }}</p>
         </div>
-        <a class="btn btn-primary" href="{{ . | relURL }}"><span class="play-glyph"></span>Launch the web synth</a>
+        <a class="btn btn-primary" href="{{ . | relURL }}"><span class="play-glyph"></span>Play in your browser</a>
       </div>
     </div>
   </section>
@@ -176,7 +179,7 @@
   <section class="section section-ruled">
     <div class="wrap">
       <p class="eyebrow">Also from Vulpus Labs</p>
-      <h2 class="section-heading" style="margin-bottom:1.5rem">Something else to play</h2>
+      <h2 class="section-heading" style="margin-bottom:1.5rem">More plugins and tools</h2>
       <ul class="also-list">
         {{ range . }}
         <li class="also-item">

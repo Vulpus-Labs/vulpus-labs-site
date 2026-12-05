@@ -8,6 +8,7 @@ accent = "#3fd8b8"
 status = "in development"
 releaseRepo = "Vulpus-Labs/patches-bundles"
 license = "MIT"
+source = "https://github.com/Vulpus-Labs/patches-bundles"
 +++
 
 Add-on module bundles for [Patches](/products/patches/). No binary release is

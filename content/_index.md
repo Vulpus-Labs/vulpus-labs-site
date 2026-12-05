@@ -5,9 +5,8 @@ title = "Vulpus Labs"
 # colour. The page body below is the paragraph under the headline. `video`
 # is a YouTube id, embedded beside the copy.
 [hero]
-headline = "Four synths you can *play right now*."
+headline = "Synths and effects, *free* to play and download."
 chips = ["CLAP", "VST3", "macOS", "Windows", "Linux"]
-highlight = "Web preview available now"
 video = "9Eo3w9CtHKI"
 videoTitle = "Vulpus Labs Showreel - vxn-1c, vxn-2b, and Poly-Kritter"
 
@@ -30,18 +29,12 @@ link = "See the effects"
 # Products without a web demo are listed here as cards, followed by `cards`.
 [others]
 eyebrow = "Also from Vulpus Labs"
-heading = "Tools for modular synthesis - build your own!"
+heading = "Tools for modular synthesis"
 
 +++
 
-Four synthesizers, all of them plugins for macOS, Windows and Linux. The
-full versions of all four run in a browser tab today — no install and no
-signup required.
+Available for [free download](/downloads/) in CLAP and VST®3 formats. The synths
+play in your [browser](/play/) too.
 
-**Beta releases of the CLAP and VST®3 plugins are available now, free:**
-download [PolyKritter](/products/polykritter/#downloads),
-[vxn-1c](/products/vxn-1c/#downloads),
-[vxn-2b](/products/vxn-2b/#downloads) or
-[Curvaceous](/products/curvaceous/#downloads). Found a bug? Email
-[vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com), or
-[get release news](#signup).
+Get release news from the [mailing list](#signup), or support the work on
+[Patreon](https://www.patreon.com/cw/VulpusLabs).

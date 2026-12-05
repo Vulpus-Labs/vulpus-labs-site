@@ -10,6 +10,7 @@ blurb = "Gamma-curved, fractional-depth bit reduction with smoothing between ste
 status = "shipping"
 formats = ["CLAP", "VST3"]
 license = "Free · MIT or Apache-2.0"
+source = "https://github.com/Vulpus-Labs/vxn-free"
 version = "0.3.1"
 signed = true
 manual = "/manuals/beverley/"

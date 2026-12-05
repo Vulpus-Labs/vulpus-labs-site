@@ -884,6 +884,10 @@ a.shot:focus-visible .shot-cta {
   max-width: 36rem;
 }
 
+.signup-copy p + p {
+  margin-top: 0.4rem;
+}
+
 .signup-form {
   display: flex;
   gap: 0.5rem;
@@ -1510,4 +1514,168 @@ a.shot:focus-visible .shot-cta {
 
 .archive-header .chip-row {
   margin-top: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   Downloads page (downloads/list.html): one <details> per product
+   -------------------------------------------------------------------------- */
+
+.dl-list {
+  border-top: 1px solid var(--line-soft);
+}
+
+.dl-item {
+  border-bottom: 1px solid var(--line-soft);
+  scroll-margin-top: 5rem;
+}
+
+.dl-item summary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.85rem;
+  padding: 1rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dl-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.dl-item summary::before {
+  content: "";
+  width: 0.45em;
+  height: 0.6em;
+  align-self: center;
+  background: var(--text-faint);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transition: transform var(--transition);
+}
+
+.dl-item[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.dl-item summary:hover .dl-name {
+  color: var(--tone);
+}
+
+.dl-name {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.dl-version,
+.dl-arch {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-faint);
+}
+
+.dl-tagline {
+  flex-basis: 100%;
+  padding-left: 1.3em;
+  color: var(--text-dim);
+  font-style: italic;
+}
+
+.dl-body {
+  padding: 0 0 1.25rem 1.3em;
+}
+
+.dl-platforms {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.dl-row {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  align-items: baseline;
+}
+
+.dl-row dt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-dim);
+}
+
+.dl-row dt svg {
+  width: 15px;
+  height: 15px;
+  fill: var(--text-dim);
+  flex: none;
+}
+
+.dl-row dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+  margin: 0;
+}
+
+.dl-row a,
+.dl-links a {
+  color: var(--tone);
+}
+
+.dl-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+  margin-top: 1rem;
+  font-size: 0.9375rem;
+}
+
+/* --------------------------------------------------------------------------
+   Browser synths page (play/list.html): faceplate beside its buttons
+   -------------------------------------------------------------------------- */
+
+.play-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding-block: clamp(1.5rem, 4vw, 2.5rem);
+  border-top: 1px solid var(--line-soft);
+}
+
+.play-name {
+  font-size: clamp(1.625rem, 3vw, 2.125rem);
+  margin-bottom: 0.4rem;
+}
+
+.play-name a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.play-name a:hover {
+  color: var(--tone);
+}
+
+.play-tagline {
+  font-style: italic;
+  color: var(--text-dim);
+  margin-bottom: 1.25rem;
+}
+
+.play-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+@media (max-width: 760px) {
+  .play-row {
+    grid-template-columns: 1fr;
+  }
+  .dl-row {
+    grid-template-columns: 1fr;
+  }
 }

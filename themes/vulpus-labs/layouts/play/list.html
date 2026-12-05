@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{/* The browser synths: every product with a web build, in weight order,
+     its faceplate beside Launch, Manual and Download. */}}
+{{ $products := where (where site.RegularPages "Type" "products") "Params.webdemo" "!=" nil }}
+<div class="wrap">
+  <header class="archive-header">
+    {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    <h1>{{ default .Title .Params.heading }}</h1>
+    {{ with .Content }}<div class="archive-description">{{ . }}</div>{{ end }}
+  </header>
+</div>
+<section class="section-tight">
+  <div class="wrap">
+    {{ range $i, $p := $products.ByWeight }}
+    {{ $demo := .Params.webdemo | relURL }}
+    <article class="play-row"{{ with .Params.accent }} style="--accent: {{ . }}"{{ end }}>
+      <div class="play-media">
+        {{ with .Resources.GetMatch "faceplate.png" }}
+        {{ partial "shot.html" (dict "img" . "label" (printf "%s — faceplate" $p.Title) "href" $demo "cta" "Play in your browser" "eager" (lt $i 2)) }}
+        {{ end }}
+      </div>
+      <div class="play-body">
+        <h2 class="play-name"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ with .Params.tagline }}<p class="play-tagline">{{ . }}</p>{{ end }}
+        <div class="play-actions">
+          <a class="btn btn-primary" href="{{ $demo }}"><span class="play-glyph"></span>Launch</a>
+          {{ with .Params.manual }}<a class="btn btn-secondary" href="{{ . | relURL }}">Manual</a>{{ end }}
+          {{ if .Params.downloads }}<a class="btn btn-secondary" href="{{ printf "/downloads/#%s" .File.ContentBaseName | relURL }}">Download</a>{{ end }}
+        </div>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

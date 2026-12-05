@@ -11,8 +11,7 @@ formats = ["CLAP", "VST3", "Browser"]
 license = "Free"
 webdemo = "/products/polykritter/web/"
 manual = "/manuals/polykritter/"
-demoNote = "No install, no account. Works in Chrome, Edge and Firefox — play it from the on-screen keyboard, your computer keys, or a MIDI controller."
-demoPitch = "The whole synth runs in the tab: the same engine, the same faceplate and every control of the plugin — and nothing to uninstall afterwards."
+demoNote = "Works in Chrome, Edge, Firefox and Safari — play it from the on-screen keyboard, your computer keys, or a MIDI controller."
 version = "0.1.7"
 signed = true
 downloadsNote = """**Free beta.** PolyKritter 0.1.7 is a beta release of the CLAP and VST®3 plugins. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
@@ -73,8 +72,7 @@ Windows and Linux ([downloads](#downloads)), and you
 can play it now in your browser: the web demo is the same engine and the same
 faceplate, compiled to WebAssembly. Play it from the on-screen keyboard,
 from your computer keys (A to ' for the notes, Z and X for the octave), or
-from a MIDI controller. It works best in Chrome, Edge or Firefox; Safari is
-not supported.
+from a MIDI controller. It works in Chrome, Edge, Firefox and Safari.
 
 ## The voice
 
