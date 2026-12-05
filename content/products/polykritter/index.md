@@ -15,7 +15,7 @@ demoNote = "No install, no account. Works in Chrome, Edge and Firefox — play i
 demoPitch = "The whole synth runs in the tab: the same engine, the same faceplate and every control of the plugin — and nothing to uninstall afterwards."
 version = "0.1.7"
 signed = true
-downloadsNote = """**Free beta.** PolyKritter 0.1.7 is a beta release of the CLAP and VST®3 plugins, free, with nothing locked and no licence code. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
+downloadsNote = """**Free beta.** PolyKritter 0.1.7 is a beta release of the CLAP and VST®3 plugins. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
 
 [install]
 clap = "PolyKritter.clap"

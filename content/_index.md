@@ -47,7 +47,6 @@ signup required.
 download [PolyKritter](/products/polykritter/#downloads),
 [vxn-1c](/products/vxn-1c/#downloads),
 [vxn-2b](/products/vxn-2b/#downloads) or
-[Curvaceous](/products/curvaceous/#downloads). Nothing is locked and
-there is no licence code. Found a bug? Email
+[Curvaceous](/products/curvaceous/#downloads). Found a bug? Email
 [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com), or
 [get release news](#signup).

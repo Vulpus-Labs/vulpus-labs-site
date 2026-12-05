@@ -14,7 +14,7 @@ webdemo = "/products/vxn-1c/web/"
 manual = "/manuals/vxn-1c/"
 version = "0.1.7"
 signed = true
-downloadsNote = """**Free beta.** vxn-1c 0.1.7 is a beta release of the CLAP and VST®3 plugins, free, with nothing locked and no licence code. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
+downloadsNote = """**Free beta.** vxn-1c 0.1.7 is a beta release of the CLAP and VST®3 plugins. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
 
 [install]
 clap = "vxn-1c.clap"

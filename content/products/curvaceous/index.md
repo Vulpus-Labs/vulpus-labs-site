@@ -13,7 +13,7 @@ webdemo = "/products/curvaceous/web/"
 manual = "/manuals/curvaceous/"
 version = "0.1.7"
 signed = true
-downloadsNote = """**Free beta.** Curvaceous 0.1.7 is a beta release of the CLAP and VST®3 plugins, free, with nothing locked and no licence code. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
+downloadsNote = """**Free beta.** Curvaceous 0.1.7 is a beta release of the CLAP and VST®3 plugins. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
 
 [install]
 clap = "Curvaceous.clap"
