@@ -10,9 +10,10 @@ status = "beta"
 formats = ["CLAP", "VST3", "Browser"]
 license = "Free"
 webdemo = "/products/curvaceous/web/"
+manual = "/manuals/curvaceous/"
 version = "0.1.7"
 signed = true
-downloadsNote = """**Free beta.** Curvaceous 0.1.7 is a beta release of the CLAP and VST®3 plugins, free, with nothing locked and no licence code. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use. Its manual is on its way."""
+downloadsNote = """**Free beta.** Curvaceous 0.1.7 is a beta release of the CLAP and VST®3 plugins, free, with nothing locked and no licence code. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
 
 [install]
 clap = "Curvaceous.clap"
@@ -129,4 +130,5 @@ mod wheel, a pitch envelope, and a slow per-copy drift.
 Each oscillator has its own octave, tuning, level and pan, and there is
 no filter: the curves are the timbre. After the voices come dynamics,
 phaser, delay, reverb and a limiter. The factory bank has over thirty
-presets: basses, keys, leads, pads and textures.
+presets: basses, keys, leads, pads and textures. The [manual](/manuals/curvaceous/)
+describes every control, with graphs computed by the engine and six worked patches.
