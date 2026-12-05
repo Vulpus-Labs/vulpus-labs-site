@@ -39,14 +39,15 @@ heading = "How it is built"
 text = "DSP notes, write-ups and the odd dead end."
 +++
 
-Four synthesizers, three of them plugins for macOS, Windows and Linux, with
-Curvaceous's on its way. The full versions of all four run in a browser tab
-today — no install and no signup required.
+Four synthesizers, all of them plugins for macOS, Windows and Linux. The
+full versions of all four run in a browser tab today — no install and no
+signup required.
 
-**Beta releases of the CLAP and VST®3 plugins are available now:** download
-[PolyKritter](/products/polykritter/#downloads),
-[vxn-1c](/products/vxn-1c/#downloads) or
-[vxn-2b](/products/vxn-2b/#downloads). Until unlocked with a licence code,
-they fade to silence briefly once a minute. Want to beta-test? Email
-[vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) for an unlock code,
-or [get release news](#signup).
+**Beta releases of the CLAP and VST®3 plugins are available now, free:**
+download [PolyKritter](/products/polykritter/#downloads),
+[vxn-1c](/products/vxn-1c/#downloads),
+[vxn-2b](/products/vxn-2b/#downloads) or
+[Curvaceous](/products/curvaceous/#downloads). Nothing is locked and
+there is no licence code. Found a bug? Email
+[vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com), or
+[get release news](#signup).

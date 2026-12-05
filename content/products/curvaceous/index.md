@@ -7,17 +7,66 @@ tagline = "Drawn-waveform synth whose curves wander and morph"
 accent = "#6fe0c4"
 blurb = "Draw two waveforms point by point, morph between them, and let every point drift on its own slow random walk, so no two notes are quite the same."
 status = "beta"
-formats = ["Browser"]
+formats = ["CLAP", "VST3", "Browser"]
+license = "Free"
 webdemo = "/products/curvaceous/web/"
-storeSoon = "The CLAP and VST®3 plugins for macOS, Windows and Linux are on their way. [Get an email](#signup) when they are out."
+version = "0.1.7"
+signed = true
+downloadsNote = """**Free beta.** Curvaceous 0.1.7 is a beta release of the CLAP and VST®3 plugins, free, with nothing locked and no licence code. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use. Its manual is on its way."""
+
+[install]
+clap = "Curvaceous.clap"
+vst3 = "Curvaceous.vst3"
+
+[[downloads]]
+platform = "macOS"
+format = "CLAP plugin"
+arch = "Universal"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/curvaceous-0.1.7-macos.clap.zip"
+
+[[downloads]]
+platform = "macOS"
+format = "VST3 plugin"
+arch = "Universal"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/curvaceous-0.1.7-macos.vst3.zip"
+
+[[downloads]]
+platform = "Windows"
+format = "CLAP plugin"
+arch = "x64"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/curvaceous-0.1.7-windows.clap.zip"
+
+[[downloads]]
+platform = "Windows"
+format = "VST3 plugin"
+arch = "x64"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/curvaceous-0.1.7-windows.vst3.zip"
+
+[[downloads]]
+platform = "Linux"
+format = "CLAP plugin"
+arch = "x64"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/curvaceous-0.1.7-linux.clap.zip"
+
+[[downloads]]
+platform = "Linux"
+format = "VST3 plugin"
+arch = "x64"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/curvaceous-0.1.7-linux.vst3.zip"
+
+[[extras]]
+label = "SHA-256 checksums"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.7/SHA256SUMS"
 +++
 
 **Curvaceous** is a synthesizer whose oscillators play a waveform you
 draw. Each oscillator has two curves, A and B, a morph between them, and
 a slow random walk on every point, so the waveform is always moving a
-little and no two notes come out quite alike. You can play it now in
-your browser: the same engine and the same faceplate as the plugin to
-come, compiled to WebAssembly.
+little and no two notes come out quite alike. It is out in beta, free,
+as a [CLAP](https://cleveraudio.org/) and VST®3 plugin for macOS, Windows
+and Linux ([downloads](#downloads)), and you can play it now in your
+browser: the web build is the same engine and the same faceplate,
+compiled to WebAssembly.
 
 It grew out of Curvaceous, our Voltage Modular oscillator, rebuilt as a
 polyphonic synth with its own modulation and effects.
