@@ -25,9 +25,11 @@ pageRef = '/manuals'
 weight = 15
 
 [[menus.main]]
-name = 'Blog'
-pageRef = '/posts'
+name = 'Patreon'
+url = 'https://www.patreon.com/cw/VulpusLabs'
 weight = 20
+[menus.main.params]
+external = true
 
 [[menus.main]]
 name = 'Repos'

@@ -11,3 +11,7 @@
 /products/vxn-2/web/*   /products/vxn-2b/web/:splat  301
 /products/vxn-2/*       /products/vxn-2b/            301
 /products/vxn-2         /products/vxn-2b/            301
+
+# The blog is gone; its links land on Patreon.
+/posts/*                https://www.patreon.com/cw/VulpusLabs  301
+/posts                  https://www.patreon.com/cw/VulpusLabs  301

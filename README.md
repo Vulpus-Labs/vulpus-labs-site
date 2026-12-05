@@ -11,8 +11,8 @@ hugo server --buildDrafts
 # Build for production
 hugo
 
-# Create new post
-hugo new content posts/my-new-post.md
+# Create new content
+hugo new content <section>/<filename>.md
 ```
 
 The development server will be available at http://localhost:1313/
@@ -23,12 +23,8 @@ The custom "vulpus-labs" theme provides:
 
 - **Modern, tech-centric design** with a dark color scheme
 - **Responsive layout** that works on desktop and mobile
-- **Homepage** displaying the three most recent posts
-- **Sidebar** with:
-  - Customizable resource links (docs, repos, products)
-  - Monthly archive navigation
+- **Homepage** with the synths, the free effects and the other products
 - **Clean typography** optimized for reading technical content
-- **Code highlighting** for technical posts
 
 ## Configuration
 
@@ -51,22 +47,8 @@ icon = '📚'
 
 ## Content Structure
 
-- `content/posts/` - Blog posts
 - `content/docs/` - Documentation pages
 - `content/products/` - Product pages
-
-## Front Matter
-
-Add these fields to your post front matter:
-
-```toml
-+++
-title = 'Post Title'
-date = '2025-11-05'
-draft = false
-readingTime = 5  # Optional: estimated reading time in minutes
-+++
-```
 
 ## Brand Elements
 

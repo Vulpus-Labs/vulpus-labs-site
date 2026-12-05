@@ -32,11 +32,6 @@ link = "See the effects"
 eyebrow = "Also from Vulpus Labs"
 heading = "Tools for modular synthesis - build your own!"
 
-
-[blog]
-eyebrow = "From the blog"
-heading = "How it is built"
-text = "DSP notes, write-ups and the odd dead end."
 +++
 
 Four synthesizers, all of them plugins for macOS, Windows and Linux. The

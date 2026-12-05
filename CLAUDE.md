@@ -20,7 +20,6 @@ hugo server
 hugo
 
 # Create new content
-hugo new content posts/my-post.md
 hugo new content <section>/<filename>.md
 ```
 
@@ -80,7 +79,7 @@ plugins.
 - Responsive; honours `prefers-reduced-motion`
 
 **Layout Features:**
-- Sticky header; nav (Synths, Effects, Modules, Manuals, Blog, Repos, Contact) from
+- Sticky header; nav (Synths, Effects, Modules, Manuals, Patreon, Repos, Contact) from
   `[menus.main]` in hugo.toml, entries with `params.external = true` open in a
   new tab
 - Templates are full-bleed: `baseof.html` no longer constrains width. Each
@@ -90,7 +89,7 @@ plugins.
   then every web-demo product's faceplate side by side, each linked to its
   page and its browser demo, with a button to `/synths/`) → the free
   effects as one composite image linked to `/effects/` → other products →
-  blog
+  signup
 - `/synths/` and `/effects/`: one showcase slab per product in the range,
   alternating sides. `/effects/` also lists each effect's downloads by
   platform in its slab, and ends with the install note, so a download is
@@ -99,12 +98,12 @@ plugins.
 - Product pages: hero with faceplate shot and a browser CTA, gallery, sound
   examples, prose, a repeat web-demo call-out, downloads, cross-links to the
   rest of the range
-- No sidebar — the monthly archive is a jump-link row on `/posts/`
+- No blog: it was removed, and `/posts/` redirects to Patreon (`static/_redirects`)
 - Mailing list: `partials/signup.html` posts straight to Buttondown
   (`vulpuslabs`), with a hidden `tag` naming where the signup came from: the
   product's slug on product pages (beta products get "Hear when X is
   released" and a pointer from the hero), `synths`/`effects` on the range
-  pages, `home` before the homepage blog, and `contact` via the
+  pages, `home` on the homepage, and `contact` via the
   `{{< signup tag="…" >}}` shortcode. Create a new tag in Buttondown when
   adding a product
 
@@ -112,15 +111,14 @@ plugins.
 - `themes/vulpus-labs/layouts/_default/baseof.html` - header, content, footer
 - `themes/vulpus-labs/layouts/index.html` - homepage; its copy comes from
   `content/_index.md` (front matter `hero` (with `video`, a YouTube id),
-  `synths`, `fx`, `others`, `blog`; the body is the hero paragraph)
+  `synths`, `fx`, `others`; the body is the hero paragraph)
 - `themes/vulpus-labs/layouts/synths/list.html` and `effects/list.html` -
   the range pages, both through `partials/range-page.html`; their copy is
   `content/synths/_index.md` and `content/effects/_index.md` (`eyebrow`,
   `heading`, body)
 - `themes/vulpus-labs/layouts/products/single.html` - product page
 - `themes/vulpus-labs/layouts/products/list.html` - products index
-- `themes/vulpus-labs/layouts/_default/single.html` - posts and standalone
-  pages; the date line is omitted when the page has no date (e.g. /contact/)
+- `themes/vulpus-labs/layouts/_default/single.html` - standalone pages; the date line is omitted when the page has no date (e.g. /contact/)
 - `themes/vulpus-labs/layouts/partials/shot.html` - a faceplate screenshot in a
   faux plugin window; resizes to webp and can wrap the shot in a link
 - `themes/vulpus-labs/layouts/partials/product-showcase.html` - one product as a

@@ -1105,7 +1105,7 @@ a.shot:focus-visible .shot-cta {
 }
 
 /* --------------------------------------------------------------------------
-   Cards: secondary products, blog teasers, archive
+   Cards: secondary products, archive
    -------------------------------------------------------------------------- */
 
 .card-grid {
@@ -1388,52 +1388,6 @@ a.shot:focus-visible .shot-cta {
 
 .archive-description p + p {
   margin-top: 0.75rem;
-}
-
-.archive-month {
-  margin-bottom: 3rem;
-  scroll-margin-top: 5rem;
-}
-
-.month-heading {
-  font-variant-caps: all-small-caps;
-  font-size: 1.0625rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  color: var(--text-faint);
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--line-soft);
-  margin-bottom: 0.5rem;
-}
-
-.archive-jump {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: 2.5rem;
-}
-
-.archive-jump a {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.4rem;
-  background: var(--panel);
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius);
-  padding: 0.2rem 0.7rem;
-  font-size: 0.9375rem;
-  color: var(--text-dim);
-  text-decoration: none;
-  transition: var(--transition);
-}
-
-.archive-jump a:hover {
-  border-color: var(--accent-line);
-  color: var(--text);
-}
-
-.archive-count {
-  color: var(--text-faint);
 }
 
 /* --------------------------------------------------------------------------
