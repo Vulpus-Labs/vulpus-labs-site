@@ -11,9 +11,9 @@ formats = ["CLAP", "VST3", "Browser"]
 license = "Free"
 webdemo = "/products/curvaceous/web/"
 manual = "/manuals/curvaceous/"
-version = "0.1.8"
+version = "0.1.9"
 signed = true
-downloadsNote = """**Free beta.** Curvaceous 0.1.8 is a beta release of the CLAP and VST®3 plugins. New in 0.1.8: a GLIDE control for portamento, and a fix for a click at the start of some Solo notes. Sessions saved with 0.1.7 open unchanged. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
+downloadsNote = """**Free beta.** Curvaceous 0.1.9 is a beta release of the CLAP and VST®3 plugins. New in 0.1.9: a wider VOICE panel. 0.1.8 added a GLIDE control for portamento and fixed a click at the start of some Solo notes. Sessions saved with earlier versions open unchanged. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
 
 [install]
 clap = "Curvaceous.clap"
@@ -23,41 +23,41 @@ vst3 = "Curvaceous.vst3"
 platform = "macOS"
 format = "CLAP plugin"
 arch = "Universal"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/curvaceous-0.1.8-macos.clap.zip"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/curvaceous-0.1.9-macos.clap.zip"
 
 [[downloads]]
 platform = "macOS"
 format = "VST3 plugin"
 arch = "Universal"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/curvaceous-0.1.8-macos.vst3.zip"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/curvaceous-0.1.9-macos.vst3.zip"
 
 [[downloads]]
 platform = "Windows"
 format = "CLAP plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/curvaceous-0.1.8-windows.clap.zip"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/curvaceous-0.1.9-windows.clap.zip"
 
 [[downloads]]
 platform = "Windows"
 format = "VST3 plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/curvaceous-0.1.8-windows.vst3.zip"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/curvaceous-0.1.9-windows.vst3.zip"
 
 [[downloads]]
 platform = "Linux"
 format = "CLAP plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/curvaceous-0.1.8-linux.clap.zip"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/curvaceous-0.1.9-linux.clap.zip"
 
 [[downloads]]
 platform = "Linux"
 format = "VST3 plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/curvaceous-0.1.8-linux.vst3.zip"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/curvaceous-0.1.9-linux.vst3.zip"
 
 [[extras]]
 label = "SHA-256 checksums"
-url = "https://downloads.vulpuslabs.com/curvaceous/0.1.8/SHA256SUMS"
+url = "https://downloads.vulpuslabs.com/curvaceous/0.1.9/SHA256SUMS"
 +++
 
 **Curvaceous** is a synthesizer whose oscillators play a waveform you
