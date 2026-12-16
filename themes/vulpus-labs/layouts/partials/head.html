@@ -16,17 +16,28 @@
 {{ $og := "" }}
 {{ $ogSize := "" }}
 {{ if .IsHome }}{{ with resources.Get "og-image.png" }}{{ $og = .Permalink }}{{ $ogSize = . }}{{ end }}{{ end }}
-{{ if not $og }}{{ with .Resources.GetMatch "faceplate.png" }}{{ $og = .Permalink }}{{ end }}{{ end }}
+{{ $ogAlt := "The Vulpus Labs fox logo beside the vxn-1c, vxn-2b and PolyKritter faceplates, stacked" }}
+{{/* A page with a faceplate: it, fitted on a 1200×630 card (the link
+     previews' 1.91:1) in the site's background, as a JPEG small enough
+     for Facebook and the rest to fetch. */}}
+{{ if not $og }}{{ with .Resources.GetMatch "faceplate.png" }}
+  {{ $fit := .Fit "1200x630" }}
+  {{ $x := div (sub 1200 $fit.Width) 2 }}{{ $y := div (sub 630 $fit.Height) 2 }}
+  {{ $card := $fit | images.Filter (images.Padding $y (sub (sub 1200 $fit.Width) $x) (sub (sub 630 $fit.Height) $y) $x "#1a1917") }}
+  {{ $card = $card.Process "jpg q85" }}
+  {{ $og = $card.Permalink }}{{ $ogSize = $card }}{{ $ogAlt = printf "The %s faceplate" $.Title }}
+{{ end }}{{ end }}
 {{ if not $og }}{{ with resources.Get "logo.png" }}{{ $og = .Permalink }}{{ end }}{{ end }}
 {{ with $og }}
 <meta property="og:image" content="{{ . }}">
 {{ with $ogSize }}
 <meta property="og:image:width" content="{{ .Width }}">
 <meta property="og:image:height" content="{{ .Height }}">
-<meta property="og:image:alt" content="The Vulpus Labs fox logo beside the vxn-1c, vxn-2b and PolyKritter faceplates, stacked">
+<meta property="og:image:alt" content="{{ $ogAlt }}">
 {{ end }}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ . }}">
+<meta name="twitter:image:alt" content="{{ $ogAlt }}">
 {{ end }}
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

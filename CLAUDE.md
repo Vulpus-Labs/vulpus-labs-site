@@ -153,6 +153,9 @@ faceplates with `python3 scripts/make-fx-image.py` (needs Pillow).
 The homepage's link preview (`og:image`) is `assets/og-image.png`, 1200×630:
 the logo beside the four hero faceplates, stacked. Rebuild it after
 recapturing them with `python3 scripts/make-og-image.py` (needs Pillow).
+A page with a `faceplate.png` (every product) previews as that faceplate
+fitted on a 1200×630 card in the site's background, a JPEG made by
+`partials/head.html`, with its size and alt text; nothing to rebuild by hand.
 
 **Front Matter:**
 
