@@ -87,7 +87,8 @@ plugins.
   (max 46rem, for running text)
 - Homepage: hero (headline and copy beside the embedded showreel video,
   then every web-demo product's faceplate side by side, each linked to its
-  page and its browser demo, with a button to `/synths/`) → the free
+  page and its browser demo, with a button to `/synths/`) → each spotlit
+  product (`spotlight = true`) as a showcase slab with its downloads → the free
   effects as one composite image linked to `/effects/` → other products →
   signup
 - `/synths/` and `/effects/`: one showcase slab per product in the range,
@@ -164,6 +165,10 @@ Products (`type = "products"`) use:
   `scripts/make-fx-image.py`) and in the products index. `/synths/` and the
   homepage's synth row are every product with a `webdemo`, whatever its
   range
+- `spotlight` - `true` gives a product without a `webdemo` a showcase slab,
+  with its downloads, on the homepage under the hero (eyebrow in
+  `content/_index.md`'s `[spotlight]`), in place of a card under "Also from
+  Vulpus Labs"
 - `accent` - hex colour driving `--accent` on that product's pages and cards
 - `tagline` - one line under the title; `blurb` - the extra sentence shown in
   showcase slabs

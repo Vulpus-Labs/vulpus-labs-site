@@ -17,6 +17,11 @@ videoTitle = "Vulpus Labs Showreel - vxn-1c, vxn-2b, and Poly-Kritter"
 eyebrow = "The synths"
 link = "See the synths"
 
+# Products with `spotlight = true` and no web demo: a showcase slab each,
+# with their downloads, under the hero.
+[spotlight]
+eyebrow = "New: the drum machine"
+
 # The free effects (products with range = "fx"), shown as one composite
 # image (assets/fx-faceplates.png, from scripts/make-fx-image.py) linked
 # to /effects/, whose own copy is content/effects/_index.md.

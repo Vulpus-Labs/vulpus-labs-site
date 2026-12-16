@@ -5,12 +5,15 @@
 {{ $other := slice }}
 {{/* The free effects (range "fx"), in a section of their own. */}}
 {{ $fx := slice }}
-{{ range $products.ByWeight }}{{ if .Params.webdemo }}{{ $featured = $featured | append . }}{{ else if eq .Params.range "fx" }}{{ $fx = $fx | append . }}{{ else }}{{ $other = $other | append . }}{{ end }}{{ end }}
+{{/* Spotlit (`spotlight = true`, no browser build): a showcase slab each, under the hero. */}}
+{{ $spotlit := slice }}
+{{ range $products.ByWeight }}{{ if .Params.webdemo }}{{ $featured = $featured | append . }}{{ else if .Params.spotlight }}{{ $spotlit = $spotlit | append . }}{{ else if eq .Params.range "fx" }}{{ $fx = $fx | append . }}{{ else }}{{ $other = $other | append . }}{{ end }}{{ end }}
 {{/* Copy lives in content/_index.md: front matter for headings, body for the hero paragraph. */}}
 {{ $hero := default dict .Params.hero }}
 {{ $synthsCopy := default dict .Params.synths }}
 {{ $others := default dict .Params.others }}
 {{ $effects := default dict .Params.fx }}
+{{ $spotlight := default dict .Params.spotlight }}
 
 <section class="hero">
   <div class="wrap">
@@ -50,6 +53,17 @@
     </div>
   </div>
 </section>
+
+{{ with $spotlit }}
+<section class="section section-ruled" id="spotlight">
+  <div class="wrap">
+    {{ with $spotlight.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+    {{ range . }}
+    {{ partial "product-showcase.html" (dict "page" . "heading" "h2" "downloads" true) }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}
 
 {{ with $fx }}
 {{ $img := resources.Get "fx-faceplates.png" }}
