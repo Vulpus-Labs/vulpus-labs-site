@@ -1,7 +1,7 @@
 +++
 title = "vxn-3"
-date = 2026-12-14
-draft = true
+date = 2026-12-16
+draft = false
 type = "products"
 range = "vxn"
 weight = 42
@@ -92,8 +92,9 @@ DAC.
 Tune, decay, drive, tilt, transient, velocity sensitivity, **VARY**
 (hit-to-hit variation) and a character control: sweep on the kick and
 toms, Weight·Crack on the snare, snap on the clap. Three choke groups.
-The kick and toms play at pitch from their own MIDI channel. Each voice
-has its own stereo output.
+The kick and toms can play at pitch from a MIDI channel of their own.
+Each voice has its own stereo output, and the effects one more; **TO
+MAIN** takes any of them out of the main mix.
 
 ## Effects and bus
 
