@@ -1,0 +1,27 @@
+{{/*  The nav's Plug-Ins panel: every plug-in by kind, the effects in a column
+      to the right. A <details>, so it opens without JavaScript; main.js closes
+      it on Escape or a click elsewhere. dict: page, name */}}
+{{ $page := .page }}
+{{ $groups := partial "plugin-groups.html" . }}
+{{ $active := false }}
+{{ range $groups }}
+{{ if and .page (eq .page $page) }}{{ $active = true }}{{ end }}
+{{ if in .products $page }}{{ $active = true }}{{ end }}
+{{ end }}
+<details class="nav-plugins">
+  <summary{{ if $active }} class="active"{{ end }}>{{ .name }}</summary>
+  <div class="nav-panel">
+    {{ range $groups }}
+    {{ if .products }}
+    <section class="nav-group nav-group-{{ .id }}">
+      <p class="nav-group-name">{{ with .page }}<a href="{{ .RelPermalink }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ end }}{{ .name }}{{ if .page }}</a>{{ end }}</p>
+      <ul>
+        {{ range .products }}
+        <li><a href="{{ .RelPermalink }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ end }}
+    {{ end }}
+  </div>
+</details>

@@ -1,11 +1,11 @@
 +++
 title = "Products"
-description = "Free synthesizers and effects, and tools for modular synthesis, from Vulpus Labs."
+description = "Free synthesizers, a drum machine and effects, and tools for modular synthesis, from Vulpus Labs."
 +++
 
 Four synthesizers, vxn-1c, vxn-2b, PolyKritter and Curvaceous, free as CLAP and
 VST®3 plugins for macOS, Windows and Linux (in beta) and playable in your
-browser; three free, open-source effects, Beverley, Wesley and Glow-Up;
+browser; a drum machine, vxn-3, as free CLAP and VST®3 plugins (in beta); three free, open-source effects, Beverley, Wesley and Glow-Up;
 Patches, a modular audio engine driven by a plain-text patch language; and
 modules for Cherry Audio's Voltage Modular, sold through Cherry Audio's store.
 

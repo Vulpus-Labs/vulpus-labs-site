@@ -79,9 +79,13 @@ plugins.
 - Responsive; honours `prefers-reduced-motion`
 
 **Layout Features:**
-- Sticky header; nav (Synths, Effects, Modules, Manuals, Downloads, Patreon, Repos, Contact) from
+- Sticky header; nav (Plug-Ins, Modules, Manuals, Downloads, Patreon, Repos, Contact) from
   `[menus.main]` in hugo.toml, entries with `params.external = true` open in a
-  new tab
+  new tab. Plug-Ins (`params.panel = 'plugins'`) opens a panel of every
+  plug-in by kind (`partials/nav-plugins.html`): synths and the drum machine on
+  the left, effects on the right; Synths and Effects there link to their range
+  pages. `partials/plugin-groups.html` decides the kinds, for the panel,
+  `/products/` and `/downloads/`, so a new product appears in all three
 - Templates are full-bleed: `baseof.html` no longer constrains width. Each
   section supplies its own `.wrap` (max 1180px) or `.wrap .wrap-prose`
   (max 46rem, for running text)
@@ -100,7 +104,7 @@ plugins.
   examples, prose, a repeat web-demo call-out, downloads, cross-links to the
   rest of the range
 - `/downloads/` (`layouts/downloads/list.html`): every product with downloads,
-  synths then effects then the rest, each a `<details>` opening to its files by
+  synths, drum machine, effects, then the rest, each a `<details>` opening to its files by
   platform; `/downloads/#slug` opens that entry. `/play/` (`layouts/play/list.html`):
   each web synth's faceplate beside Launch, Manual and Download
 - Products may set `source` (a repository URL) for a Source button
@@ -168,6 +172,8 @@ Products (`type = "products"`) use:
   `scripts/make-fx-image.py`) and in the products index. `/synths/` and the
   homepage's synth row are every product with a `webdemo`, whatever its
   range
+- `family` - `"drums"` lists the product as a drum machine; the other kinds
+  follow from `webdemo` (synth) and `range = "fx"` (effect)
 - `spotlight` - `true` gives a product without a `webdemo` a showcase slab,
   with its downloads, on the homepage under the hero (eyebrow in
   `content/_index.md`'s `[spotlight]`), in place of a card under "Also from

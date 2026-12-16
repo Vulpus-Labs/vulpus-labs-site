@@ -3,10 +3,10 @@
      opens to its files by platform, then format. /downloads/#slug opens
      that product's entry. */}}
 {{ $all := (where (where site.RegularPages "Type" "products") "Params.downloads" "!=" nil).ByWeight }}
-{{/* The synths, then the effects, then the rest. */}}
-{{ $synths := slice }}{{ $fx := slice }}{{ $rest := slice }}
-{{ range $all }}{{ if .Params.webdemo }}{{ $synths = $synths | append . }}{{ else if eq .Params.range "fx" }}{{ $fx = $fx | append . }}{{ else }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
-{{ $products := $synths | append $fx | append $rest }}
+{{/* The plug-ins by kind, as in the nav, then the rest. */}}
+{{ $products := slice }}
+{{ range partial "plugin-groups.html" . }}{{ range .products }}{{ if in $all . }}{{ $products = $products | append . }}{{ end }}{{ end }}{{ end }}
+{{ range $all }}{{ if not (in $products .) }}{{ $products = $products | append . }}{{ end }}{{ end }}
 <div class="wrap wrap-prose">
   <header class="archive-header">
     {{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}

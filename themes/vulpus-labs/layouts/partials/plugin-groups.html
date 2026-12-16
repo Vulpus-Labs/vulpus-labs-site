@@ -1,0 +1,15 @@
+{{/*  The plug-ins by kind, each group in weight order: the one place that
+      decides what is a synth, a drum machine or an effect. Used by the nav's
+      Plug-Ins panel, /products/ and /downloads/. Returns a slice of dicts:
+      id, name, page (the group's own page, or nil), products. */}}
+{{ $synths := slice }}{{ $drums := slice }}{{ $fx := slice }}
+{{ range (where site.RegularPages "Type" "products").ByWeight }}
+{{ if eq .Params.family "drums" }}{{ $drums = $drums | append . }}
+{{ else if .Params.webdemo }}{{ $synths = $synths | append . }}
+{{ else if eq .Params.range "fx" }}{{ $fx = $fx | append . }}{{ end }}
+{{ end }}
+{{ return slice
+  (dict "id" "synths" "name" "Synths" "page" (site.GetPage "/synths") "products" $synths)
+  (dict "id" "drums" "name" "Drum Machine" "page" nil "products" $drums)
+  (dict "id" "effects" "name" "Effects" "page" (site.GetPage "/effects") "products" $fx)
+}}

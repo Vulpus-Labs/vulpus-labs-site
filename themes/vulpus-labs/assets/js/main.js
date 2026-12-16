@@ -51,3 +51,25 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tag);
   else tag();
 })();
+
+// The nav's Plug-Ins panel closes on Escape, a click elsewhere, or when
+// keyboard focus leaves it.
+(function () {
+  function init() {
+    var nav = document.querySelector(".nav-plugins");
+    if (!nav) return;
+    document.addEventListener("click", function (e) {
+      if (!nav.contains(e.target)) nav.open = false;
+    });
+    nav.addEventListener("focusout", function (e) {
+      if (e.relatedTarget && !nav.contains(e.relatedTarget)) nav.open = false;
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !nav.open) return;
+      nav.open = false;
+      nav.querySelector("summary").focus();
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();

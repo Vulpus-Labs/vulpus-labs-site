@@ -4,6 +4,7 @@ date = 2026-12-16
 draft = false
 type = "products"
 range = "vxn"
+family = "drums"
 spotlight = true
 weight = 42
 tagline = "Fourteen synthesised drum voices, seven kits from 1980 to 1990, their DACs modelled"

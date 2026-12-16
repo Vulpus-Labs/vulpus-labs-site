@@ -1,8 +1,8 @@
 {{ define "main" }}
-{{/* As on the homepage: the synths are the products with a browser
-     build, the free effects are range "fx", and the rest follow. */}}
-{{ $vxn := slice }}{{ $fx := slice }}{{ $other := slice }}
-{{ range .Pages.ByWeight }}{{ if .Params.webdemo }}{{ $vxn = $vxn | append . }}{{ else if eq .Params.range "fx" }}{{ $fx = $fx | append . }}{{ else }}{{ $other = $other | append . }}{{ end }}{{ end }}
+{{/* The plug-ins by kind, as in the nav, then the rest. */}}
+{{ $groups := partial "plugin-groups.html" . }}
+{{ $plugins := slice }}{{ range $groups }}{{ range .products }}{{ $plugins = $plugins | append . }}{{ end }}{{ end }}
+{{ $other := slice }}{{ range .Pages.ByWeight }}{{ if not (in $plugins .) }}{{ $other = $other | append . }}{{ end }}{{ end }}
 
 <div class="wrap">
   <header class="archive-header">
@@ -12,26 +12,17 @@
   </header>
 </div>
 
-{{ with $vxn }}
-<section class="section-tight">
+{{ range $g, $group := $groups }}
+{{ with .products }}
+<section class="{{ if $g }}section section-ruled{{ else }}section-tight{{ end }}" id="{{ $group.id }}">
   <div class="wrap">
-    <p class="eyebrow">The synths</p>
+    <p class="eyebrow">{{ $group.name }}</p>
     {{ range $i, $p := . }}
-    {{ partial "product-showcase.html" (dict "page" $p "heading" "h2" "eager" (eq $i 0)) }}
+    {{ partial "product-showcase.html" (dict "page" $p "heading" "h2" "eager" (and (eq $g 0) (eq $i 0))) }}
     {{ end }}
   </div>
 </section>
 {{ end }}
-
-{{ with $fx }}
-<section class="section section-ruled" id="fx">
-  <div class="wrap">
-    <p class="eyebrow">Free effects</p>
-    {{ range . }}
-    {{ partial "product-showcase.html" (dict "page" . "heading" "h2") }}
-    {{ end }}
-  </div>
-</section>
 {{ end }}
 
 {{ with $other }}

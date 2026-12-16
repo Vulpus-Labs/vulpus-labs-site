@@ -282,6 +282,111 @@ img {
   text-underline-offset: 0.3em;
 }
 
+/* The Plug-Ins panel (partials/nav-plugins.html): synths and the drum machine
+   in the left column, effects in the right. */
+.nav-plugins {
+  position: relative;
+}
+
+.nav-plugins summary {
+  list-style: none;
+  cursor: pointer;
+  color: var(--text-dim);
+  font-size: 1rem;
+  padding: 0.4rem 0.75rem;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.nav-plugins summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-plugins summary::after {
+  content: "";
+  display: inline-block;
+  width: 0.35em;
+  height: 0.35em;
+  margin-left: 0.5em;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-0.2em) rotate(45deg);
+}
+
+.nav-plugins[open] summary::after {
+  transform: translateY(0.05em) rotate(225deg);
+}
+
+.nav-plugins summary:hover,
+.nav-plugins[open] summary,
+.nav-plugins summary.active {
+  color: var(--text);
+}
+
+.nav-plugins summary.active {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+}
+
+.nav-panel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(10rem, 1fr));
+  grid-template-rows: auto 1fr;
+  gap: 1.25rem 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.nav-group {
+  grid-column: 1;
+}
+
+.nav-group-effects {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.nav-group-name {
+  margin: 0 0 0.35rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9375rem;
+  color: var(--text-faint);
+}
+
+.site-nav .nav-group ul {
+  display: block;
+}
+
+.site-nav .nav-group a {
+  padding: 0.25rem 0;
+  font-size: 1rem;
+}
+
+.site-nav .nav-group-name a {
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}
+
+.site-nav .nav-group-name a:hover {
+  color: var(--text);
+}
+
+.site-nav .nav-group a[aria-current] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+}
+
 /* --------------------------------------------------------------------------
    Buttons
    -------------------------------------------------------------------------- */
@@ -1470,6 +1575,28 @@ a.shot:focus-visible .shot-cta {
   .site-nav a {
     padding: 0.35rem 0.6rem;
     font-size: 0.8125rem;
+  }
+
+  .nav-plugins summary {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.8125rem;
+  }
+
+  /* Across the header's width, under it. */
+  .nav-plugins {
+    position: static;
+  }
+
+  .nav-panel {
+    top: 100%;
+    right: 0;
+    grid-template-columns: 1fr 1fr;
+    border-inline: 0;
+    border-radius: 0;
+  }
+
+  .site-nav .nav-group a {
+    padding-block: 0.45rem;
   }
 
   .site-tagline {

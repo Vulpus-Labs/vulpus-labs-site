@@ -4,15 +4,13 @@ title = 'Vulpus Labs'
 theme = 'vulpus-labs'
 
 [menus]
+# Opens a panel of every plug-in by kind (partials/nav-plugins.html).
 [[menus.main]]
-name = 'Synths'
-pageRef = '/synths'
+name = 'Plug-Ins'
+pageRef = '/products'
 weight = 10
-
-[[menus.main]]
-name = 'Effects'
-pageRef = '/effects'
-weight = 12
+[menus.main.params]
+panel = 'plugins'
 
 [[menus.main]]
 name = 'Modules'

@@ -19,10 +19,14 @@
       {{ range . }}
       {{ $external := .Params.external }}
       <li>
+        {{ if eq .Params.panel "plugins" }}
+        {{ partial "nav-plugins.html" (dict "page" $ "name" .Name) }}
+        {{ else }}
         <a href="{{ .URL }}"
           {{- if $external }} class="external" target="_blank" rel="noopener noreferrer"
           {{- else if $.IsMenuCurrent .Menu . }} class="active" aria-current="page"
           {{- else if $.HasMenuCurrent .Menu . }} class="active" aria-current="true"{{ end }}>{{ .Name }}{{ if $external }}<span class="external-marker" aria-hidden="true">↗</span>{{ end }}</a>
+        {{ end }}
       </li>
       {{ end }}
     </ul>
