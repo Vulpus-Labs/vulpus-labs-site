@@ -69,6 +69,14 @@
     </section>
   </div>
 
+  {{ with .Params.video }}
+  <section class="section-tight" id="video">
+    <div class="wrap">
+      {{ partial "youtube.html" (dict "id" . "title" (default (printf "%s video" $page.Title) $page.Params.videoTitle)) }}
+    </div>
+  </section>
+  {{ end }}
+
   {{ with $extraShots }}
   <section class="section-tight">
     <div class="wrap">

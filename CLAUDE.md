@@ -206,6 +206,8 @@ Products (`type = "products"`) use:
   a `store` nor `downloads` (e.g. "coming soon to KVR Marketplace")
 - `manual` - path to the product's manual page, e.g. `/manuals/vxn-1c/`; adds a
   Manual button to the hero
+- `video` - a YouTube id, embedded under the hero of the product page;
+  `videoTitle` - the player's title
 - `[[audio]]` - either `file` (a glob matched against the page bundle's
   resources) or `url` (a path served from `static/`, e.g.
   `/media/demo.m4a`), plus optional `title` and `caption` (rendered as
