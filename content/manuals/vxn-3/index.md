@@ -2,16 +2,16 @@
 title = "vxn-3"
 date = 2026-12-12
 weight = 6
-platform = "CLAP and VST3 plugin"
+platform = "CLAP, VST3 and Audio Unit plugin"
 accent = "#a8457f"
 summary = "A drum machine of fourteen synthesised voices, each a body, a noise and a ROM hit through the converter of the year its kit is named for, with a gated reverb, a tape echo and a bus."
 pdf = "vxn-3-Manual.pdf"
-pages = 30
+pages = 31
 +++
 
-The manual for vxn-3 0.1.0, a free beta, covers:
+The manual for vxn-3 0.1.1, a free beta, covers:
 
-- installing the CLAP and VST3 on macOS, Windows and Linux;
+- installing the CLAP and VST3 on macOS, Windows and Linux, and the Audio Unit on macOS;
 - a tour of the faceplate, section by section, with a view of each part;
 - a voice's three layers, Decay, Character on each voice, the chain, velocity, Variation,
   choke groups, mute and solo;

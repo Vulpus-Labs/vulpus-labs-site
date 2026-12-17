@@ -11,64 +11,72 @@ tagline = "Fourteen synthesised drum voices, seven kits from 1980 to 1990, their
 accent = "#a8457f"
 blurb = "With gated reverb, tape echo, a bus compressor and a stereo output per voice. Play it from your host, a MIDI controller or its pads."
 status = "beta"
-formats = ["CLAP", "VST3"]
+formats = ["CLAP", "VST3", "Audio Unit"]
 license = "Free"
 manual = "/manuals/vxn-3/"
 video = "L-mcAWw4HKw"
 videoTitle = "VXN-3: drum machine from Vulpus Labs"
-version = "0.1.0"
+version = "0.1.1"
 signed = true
 source = "https://github.com/Vulpus-Labs/vxn-3"
-downloadsNote = """**Free beta.** vxn-3 0.1.0 is a beta release of the CLAP and VST®3 plugins. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
+downloadsNote = """**Free beta.** vxn-3 0.1.1 is a beta release of the CLAP, VST®3 and Audio Unit plugins. The Audio Unit, for macOS, is new and has been tested in REAPER but not yet in Logic Pro or GarageBand. Found a bug? Email [vulpuslabs@gmail.com](mailto:vulpuslabs@gmail.com) and say which OS and DAW you use."""
 
 [install]
 clap = "vxn-3.clap"
 vst3 = "vxn-3.vst3"
+au = "vxn-3.component"
 
 [[downloads]]
 platform = "macOS"
 format = "CLAP plugin"
 arch = "Universal"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/vxn-3-0.1.0-macos.clap.zip"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-macos.clap.zip"
 
 [[downloads]]
 platform = "macOS"
 format = "VST3 plugin"
 arch = "Universal"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/vxn-3-0.1.0-macos.vst3.zip"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-macos.vst3.zip"
+
+[[downloads]]
+platform = "macOS"
+format = "Audio Unit"
+arch = "Universal"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-macos.component.zip"
 
 [[downloads]]
 platform = "Windows"
 format = "CLAP plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/vxn-3-0.1.0-windows.clap.zip"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-windows.clap.zip"
 
 [[downloads]]
 platform = "Windows"
 format = "VST3 plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/vxn-3-0.1.0-windows.vst3.zip"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-windows.vst3.zip"
 
 [[downloads]]
 platform = "Linux"
 format = "CLAP plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/vxn-3-0.1.0-linux.clap.zip"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-linux.clap.zip"
 
 [[downloads]]
 platform = "Linux"
 format = "VST3 plugin"
 arch = "x64"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/vxn-3-0.1.0-linux.vst3.zip"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/vxn-3-0.1.1-linux.vst3.zip"
 
 [[extras]]
 label = "SHA-256 checksums"
-url = "https://downloads.vulpuslabs.com/vxn-3/0.1.0/SHA256SUMS"
+url = "https://downloads.vulpuslabs.com/vxn-3/0.1.1/SHA256SUMS"
 +++
 
 **vxn-3** is a drum machine with fourteen synthesised voices and no
-samples. Free beta, [CLAP](https://cleveraudio.org/) and VST®3, for
-macOS, Windows and Linux ([downloads](#downloads)). No sequencer: play
+samples. Free beta, [CLAP](https://cleveraudio.org/) and VST®3 for
+macOS, Windows and Linux, and an Audio Unit for macOS
+([downloads](#downloads)). No sequencer: play
 it from your host's piano roll, a MIDI controller or its pads.
 
 ## Voices

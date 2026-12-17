@@ -1,7 +1,8 @@
 {{/* A grid of download cards and the unsigned-binaries callout.
      Context: dict with `downloads` (each `platform`, `format`, `arch`, and an
      `asset` resolved against `repo` and `release`, or a full `url`) and
-     `install` (`clap` and `vst3` bundle names for the xattr commands).
+     `install` (`clap` and `vst3` bundle names for the xattr commands, and
+     `au`, an Audio Unit's, which only the signed callout names).
      `signed`: the macOS builds are signed and notarized, so the callout
      says where each platform's plugin goes instead of how to clear the
      quarantine flag. */}}
@@ -19,15 +20,17 @@
   {{ end }}
 </div>
 {{ if .signed }}
-{{ $clap := "the .clap file" }}{{ $vst3 := "" }}
-{{ with .install }}{{ with .clap }}{{ $clap = . }}{{ end }}{{ with .vst3 }}{{ $vst3 = . }}{{ end }}{{ end }}
+{{ $clap := "the .clap file" }}{{ $vst3 := "" }}{{ $au := "" }}
+{{ with .install }}{{ with .clap }}{{ $clap = . }}{{ end }}{{ with .vst3 }}{{ $vst3 = . }}{{ end }}{{ with .au }}{{ $au = . }}{{ end }}{{ end }}
 <aside class="downloads-callout">
   <h3>Installing</h3>
   <p>Unzip the download and copy <code>{{ $clap }}</code> into your CLAP
-    folder{{ with $vst3 }}, or <code>{{ . }}</code> into your VST3 folder{{ end }},
+    folder{{ with $vst3 }}, or <code>{{ . }}</code> into your VST3 folder{{ end }}{{ with $au }},
+    or on macOS <code>{{ . }}</code> into your Components folder{{ end }},
     then rescan plugins in your DAW:</p>
   <pre><code>{{ if $vst3 }}macOS     CLAP  ~/Library/Audio/Plug-Ins/CLAP/
-          VST3  ~/Library/Audio/Plug-Ins/VST3/
+          VST3  ~/Library/Audio/Plug-Ins/VST3/{{ if $au }}
+          AU    ~/Library/Audio/Plug-Ins/Components/{{ end }}
 Windows   CLAP  C:\Program Files\Common Files\CLAP\
           VST3  C:\Program Files\Common Files\VST3\
 Linux     CLAP  ~/.clap/
